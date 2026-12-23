@@ -11,11 +11,11 @@
     "format:check": "prettier --check \"**/*.{ts,js,json,md}\"",
     "test": "vitest --run",
     "test:watch": "vitest",
-    "dev": "node init && node src/main.ts dev",
-    "start": "node init && node src/main.ts start",
+    "dev": "node src/main.ts dev",
+    "start": "node src/main.ts start",
     "token-server": "node src/tokenServer.ts",
     "demo": "concurrently -n token-server,agent,frontend -c blue,green,magenta \"pnpm run token-server\" \"pnpm run dev\" \"pnpm --filter frontend dev\"",
-    "build": "node init && pnpm --filter frontend build"
+    "build": "pnpm --filter frontend build"
   },
   "engines": {
     "node": ">=24.0.0",
